@@ -25,13 +25,17 @@ WORKFLOWS=(
 )
 
 CHECKPOINT_MODELS=(
-    "https://civitai.com/api/download/models/2682208?token=9dcfef38b5bed3fca26b9832b977473c"
+    "https://civitai.com/api/download/models/3443487?token=9dcfef38b5bed3fca26b9832b977473c"
 )
 
 UNET_MODELS=(
 )
 
 LORA_MODELS=(
+    "https://civitai.com/api/download/models/3361751?token=9dcfef38b5bed3fca26b9832b977473c"
+    "https://civitai.com/api/download/models/3389800?token=9dcfef38b5bed3fca26b9832b977473c"
+    "https://civitai.com/api/download/models/3330524?token=9dcfef38b5bed3fca26b9832b977473c"
+    "https://civitai.com/api/download/models/3321946?token=9dcfef38b5bed3fca26b9832b977473c"
 )
 
 VAE_MODELS=(
@@ -45,7 +49,7 @@ CONTROLNET_MODELS=(
 )
 
 TEXT_ENCODERS=(
-     "https://huggingface.co/DavidAU/Qwen3-0.6B-heretic-abliterated-uncensored/resolve/main/model.safetensors"
+     "https://huggingface.co/circlestone-labs/Anima/resolve/main/split_files/text_encoders/qwen_3_06b_base.safetensors"
 )
 
 ### DO NOT EDIT BELOW HERE UNLESS YOU KNOW WHAT YOU ARE DOING ###
